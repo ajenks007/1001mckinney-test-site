@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - 1001 McKinney</title>
+  <meta name="description" content="1001 McKinney is a nationally recognized historic landmark office building in Houston. Learn more about the building's rich history, amenities, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-diamond">
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="60,4 116,60 60,116 4,60" fill="#1a1a0e" stroke="#c9a84c" stroke-width="3"/>
+          <text x="60" y="52" text-anchor="middle" fill="#c9a84c" font-family="Montserrat" font-size="11" font-weight="600" letter-spacing="2">1001</text>
+          <text x="60" y="67" text-anchor="middle" fill="#c9a84c" font-family="Montserrat" font-size="9" font-weight="400" letter-spacing="3">McKINNEY</text>
+          <text x="60" y="80" text-anchor="middle" fill="#c9a84c" font-family="Montserrat" font-size="7" letter-spacing="3">HOUSTON</text>
+        </svg>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="about.html" style="color:var(--gold)">About the Building</a>
+      <a href="amenities.html">Building Amenities</a>
+      <a href="contact.html">Contact Us</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <div class="nav-mobile" id="mobileMenu">
+      <a href="about.html">About the Building</a>
+      <a href="amenities.html">Building Amenities</a>
+      <a href="leasing.html">Leasing Opportunities</a>
+      <a href="tenant-portal.html">Tenant Portal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- HERO using lobby render -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('lobby.png');"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <h1>About 1001 McKinney</h1>
+      <p>A historic downtown Houston office space that seamlessly integrates timeless architecture with today's first-class working amenities.</p>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="content-section alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="bee-icon">&#x1F41D;</span>
+        <h2>A Piece of Houston History</h2>
+        <span class="gold-line"></span>
+      </div>
+      <div style="max-width:800px; margin: 0 auto;">
+        <p>Our building wasn't always called 1001 McKinney. Our origins date back to 1939, when renowned architect Alfred C. Finn was charged to design a building for Houston's City National Bank. Construction finally began in 1946, and a long-overdue grand opening was held on October 13, 1947. Billed as the <em>"First Post-War Skyscraper of the Southwest"</em> and the second tallest building in Houston at the time, 1001 McKinney was introduced with excited fanfare.</p>
+        <p>When creating 1001, Finn &mdash; who designed several of Houston's beloved landmarks including The Rice Hotel in Downtown and the San Jacinto Monument in Baytown &mdash; was inspired by Art Moderne, an architectural style that emphasizes simple, streamlined shapes and curved lines.</p>
+        <p>Today, much of the building's original Art Moderne design still exists: the marble walls, the geometric designs, the grand ceiling detail, the three-story red marble columns, and so much more. Recognized by the National Register of Historic Places, 1001 McKinney is a premier example of historic preservation in downtown Houston.</p>
+        <p>In 2020, TRC Capital Partners leveraged historic tax credits to engage Gensler Houston for a sweeping renovation &mdash; transforming what had become a sterile lobby back into the inviting, warmly appointed Art Deco space Finn envisioned. Both lobbies were unified, circulation improved, and all six elevators modernized.</p>
+        <div class="cta-pair" style="justify-content:flex-start; margin-top:2rem;">
+          <a href="leasing.html" class="btn btn-outline">Leasing Opportunities</a>
+          <a href="contact.html" class="btn btn-gold">Schedule a Tour</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MURAL SECTION -->
+  <section class="content-section" style="background: var(--dark); padding: 0;">
+    <div class="mural-band" style="position:relative;">
+      <img src="mural.jpg" alt="Tim Huhn mural in the 1001 McKinney lobby" style="height:320px;">
+      <div class="mural-caption">The Tim Huhn Mural &mdash; 10 ft. tall &times; nearly 100 linear ft. spanning the entire lobby</div>
+    </div>
+    <div class="container" style="padding: 4rem 2rem; max-width:800px; margin:0 auto; text-align:center;">
+      <h2 style="color:var(--gold);">The Lobby Mural</h2>
+      <div class="gold-divider"></div>
+      <p style="color:rgba(247,244,238,0.75);">Artist Tim Huhn spent three months creating the spectacular 10-foot-tall, nearly 100-linear-foot mural that spans the entire lobby. The piece tells the story of the building's origins amid Houston's rise as a metropolitan city. The female figure represents Houston's rural beauty and natural resources &mdash; the bayou, the bluebonnet, the magnolia. The male figure symbolizes the industrialized driving force of the 1930s: oil pump jacks, streamliners, and airplanes moving into the future.</p>
+      <p style="color:rgba(247,244,238,0.75);">Huhn incorporated elements of the building's original 1947 design throughout &mdash; the bottom border is inspired by exterior architectural cornices, while the corners are decorated with pairs of honeybees, referencing the air vent designs in the building's entrances.</p>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="content-section" style="background: var(--dark-mid); padding: 4rem 0;">
+    <div class="container">
+      <div class="section-header">
+        <h2 style="color: var(--gold);">1001 McKinney by the Numbers</h2>
+        <span class="gold-line"></span>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">1947</span>
+          <span class="stat-label" style="color:rgba(247,244,238,0.5)">Grand opening as the City National Bank Building — Oct. 13, 1947</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">23</span>
+          <span class="stat-label" style="color:rgba(247,244,238,0.5)">Floors in our downtown high rise</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">777</span>
+          <span class="stat-label" style="color:rgba(247,244,238,0.5)">Covered parking spaces with keyless entry &amp; reserved options</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">375K</span>
+          <span class="stat-label" style="color:rgba(247,244,238,0.5)">Square feet of office space</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">100+</span>
+          <span class="stat-label" style="color:rgba(247,244,238,0.5)">Restaurants within a mile</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">27</span>
+          <span class="stat-label" style="color:rgba(247,244,238,0.5)">Hotels within a mile of 1001 McKinney</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">97</span>
+          <span class="stat-label" style="color:rgba(247,244,238,0.5)">Walk Score &mdash; A Walker's Paradise</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label" style="color:rgba(247,244,238,0.5)">Secure keycard access &amp; Lobby Ambassador security</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE HONEYBEE -->
+  <section class="content-section alt">
+    <div class="container" style="max-width:800px; margin: 0 auto; text-align:center;">
+      <div class="section-header">
+        <span class="bee-icon" style="font-size:2.5rem;">&#x1F41D;</span>
+        <h2>The Honeybee</h2>
+        <span class="gold-line"></span>
+      </div>
+      <p>Of all the details from Finn's original design, we have a favorite: the honeybee. Aloft the building's Main Street entry sits an aluminum frame embossed with the icon of a bee. The bee is symbolic of diligence, work, and good order &mdash; a perfect icon for the original City National Bank, and just as fitting for 1001 McKinney today.</p>
+      <p>We loved the symbol so much that we incorporated it throughout the 1001 McKinney brand, including our logo. Our team prides itself on being hard-working, nimble, fast, and efficient &mdash; just like a bee.</p>
+      <a href="contact.html" class="btn btn-dark" style="margin-top:1.5rem;">Schedule a Tour</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" width="80">
+          <polygon points="60,4 116,60 60,116 4,60" fill="#1a1a0e" stroke="#c9a84c" stroke-width="3"/>
+          <text x="60" y="52" text-anchor="middle" fill="#c9a84c" font-family="Montserrat" font-size="11" font-weight="600" letter-spacing="2">1001</text>
+          <text x="60" y="67" text-anchor="middle" fill="#c9a84c" font-family="Montserrat" font-size="9" font-weight="400" letter-spacing="3">McKINNEY</text>
+          <text x="60" y="80" text-anchor="middle" fill="#c9a84c" font-family="Montserrat" font-size="7" letter-spacing="3">HOUSTON</text>
+        </svg>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About the Building</a>
+        <a href="amenities.html">Building Amenities</a>
+        <a href="leasing.html">Leasing Opportunities</a>
+        <a href="tenant-portal.html">Tenant Portal</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <p class="footer-address">1001 McKinney St, Houston, TX 77002 &nbsp;|&nbsp; 713.333.1001</p>
+      <p class="footer-copy">&copy; 2025 1001 McKinney. Owned and managed by TRC Capital Partners.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
